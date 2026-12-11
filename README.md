@@ -31,7 +31,7 @@ Computer Science student and Back-end developer focused on RESTful APIs, solid f
 ### 👤 About me:
 
 * 🎓 **Computer Science** Student at CESAR School
-* 💼 Back-end Developer @ **SERPRO**  
+* 💼 Back-end Developer  
 * ☕ Development with **Java and Spring Boot**  
 * 🔌 Building **REST / RESTful APIs**
 
@@ -40,7 +40,7 @@ Computer Science student and Back-end developer focused on RESTful APIs, solid f
 ### 📫 Connect with me:
 
 <div align="left">
-  <a href="https://www.linkedin.com/in/mateus-dornellas" target="_blank">
+  <a href="https://www.linkedin.com/in/mateusdornellascf/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="mailto:mateusdornellascf@gmail.com">
